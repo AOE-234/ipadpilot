@@ -1,0 +1,41 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		A0000000000000000000000A /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = A0000000000000000000000B;
+			compatibilityVersion = "Xcode 15.0";
+			mainGroup = A0000000000000000000000C;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+			);
+		};
+		A0000000000000000000000B = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0000000000000000000000D,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A0000000000000000000000C = {
+			isa = PBXGroup;
+			children = (
+			);
+			sourceTree = "<group>";
+		};
+		A0000000000000000000000D = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+	};
+	rootObject = A0000000000000000000000A;
+}
